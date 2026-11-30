@@ -24,8 +24,8 @@ interface ApiResponse {
   aiAnalysis: AiAnalysis | null;
 }
 
-const API_URL = import.meta.env.VITE_API_URL;
-console.log("API_URL:", API_URL);
+const API_URL = import.meta.env.VITE_API_URL || "";
+
 const ResumeAnalyzer = () => {
   const [file, setFile] = useState<File | null>(null);
   const [response, setResponse] = useState<ApiResponse | null>(null);
@@ -50,36 +50,24 @@ const ResumeAnalyzer = () => {
     setLoading(true);
 
     try {
-      const res = await fetch(`${API_URL}/analyze`, {
+      const res = await fetch(`${API_URL}/api/analyze`, {
         method: "POST",
         body: formData,
       });
-      console.log("STATUS:", res.status); 
+     
+      if (!res.ok) {
+        throw new Error(`HTTP error: ${res.status}`);
+      }
 
       const data: ApiResponse = await res.json();
-      console.log("Backend response:", data);
       setResponse(data);
-      
-      } catch (err) {
-    console.error("UPLOAD FAILED:", err);
-  } finally {
-    setLoading(false);
-  }
-};
-  //     if (!res.ok) {
-  //       const text = await res.text();
-  //       console.error("Server response:", text);
-  //       throw new Error(text);
-  //     }
+    } catch (error) {
+      console.error("Resume analysis error:", error);
+    } finally {
+      setLoading(false);
+    }
+  };
 
-     
-  //     window.scrollTo({ top: 400, behavior: "smooth" });
-  //   } catch (error) {
-  //     console.error("Upload error:", error);
-  //   } finally {
-  //     setLoading(false); // stop spinner
-  //   }
-  // };
   const getScoreColor = (score: number) => {
     if (score >= 80) return "green";
     if (score >= 50) return "orange";
