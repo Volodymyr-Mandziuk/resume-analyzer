@@ -14,7 +14,7 @@ An AI-powered **resume analysis application** built with **React, TypeScript, Fi
 Upload your PDF resume and receive intelligent feedback, resume insights, and improvement suggestions.
 
 ### 🔗 Live Demo
-👉 [Live Demo](https://YOUR_PROJECT_ID.web.app)
+👉 https://my-portfolio-841e6.web.app/resume-analyzer
 
 ---
 
@@ -73,17 +73,11 @@ resume-analyzer/
 
 ### Main Page
 
-```md
-Add your screenshot here:
-screenshots/main-page.png
-```
+[](resume-analyzer-frontend/screenshots/main-page.png)
 
 ### Analysis Result
 
-```md
-Add your screenshot here:
-screenshots/analysis-result.png
-```
+[](resume-analyzer-frontend/screenshots/analysis-result.png)
 
 ---
 
@@ -92,7 +86,7 @@ screenshots/analysis-result.png
 ### Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/resume-analyzer.git
+git clone https://github.com/Volodymyr-Mandziuk/resume-analyzer.git
 cd resume-analyzer
 ```
 
@@ -126,28 +120,6 @@ Firebase Emulator runs on:
 
 ```txt
 http://localhost:5001
-```
-
----
-
-## 🔑 Environment Variables
-
-Create a `.env` file inside:
-
-```txt
-functions/
-```
-
-Example:
-
-```env
-OPENAI_API_KEY=your_api_key
-```
-
-Frontend `.env`:
-
-```env
-VITE_API_URL=http://localhost:5001/YOUR_PROJECT/us-central1/api
 ```
 
 ---
@@ -187,7 +159,7 @@ The application is optimized for:
 **Volodymyr Mandziuk**
 
 GitHub:
-https://github.com/YOUR_USERNAME
+https://github.com/Volodymyr-Mandziuk
 
 ---
 
