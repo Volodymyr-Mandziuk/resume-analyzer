@@ -73,11 +73,11 @@ resume-analyzer/
 
 ### Main Page
 
-[](resume-analyzer-frontend/screenshots/main-page.png)
+![Resume Analyzer - Main Page](resume-analyzer-frontend/screenshots/main-page.png)
 
 ### Analysis Result
 
-[](resume-analyzer-frontend/screenshots/analysis-result.png)
+![Resume Analyzer - Analysis Result](resume-analyzer-frontend/screenshots/analysis-result.png)
 
 ---
 
